@@ -187,5 +187,3 @@ This is not yet a complete implementation of the assignment:
 - Add a configurable Redis address to the CLI and nodes to support machines
   sharing one Redis instance. Node crash recovery is not implemented.
 
-See the assignment hand-in instructions for repository visibility, tagging
-`1.0.0`, and submission.
